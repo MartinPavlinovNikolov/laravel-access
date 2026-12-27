@@ -1,0 +1,70 @@
+{
+    "name": "laravel-access/laravel-access",
+    "description": "Standalone roles, permissions, and actions for Laravel with optional teams and a JSON management API.",
+    "keywords": [
+        "laravel",
+        "authorization",
+        "roles",
+        "permissions",
+        "actions",
+        "acl",
+        "rbac"
+    ],
+    "homepage": "https://github.com/laravel-access/laravel-access",
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Laravel Access"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "illuminate/auth": "^13.0",
+        "illuminate/cache": "^13.0",
+        "illuminate/console": "^13.0",
+        "illuminate/contracts": "^13.0",
+        "illuminate/database": "^13.0",
+        "illuminate/http": "^13.0",
+        "illuminate/routing": "^13.0",
+        "illuminate/support": "^13.0",
+        "illuminate/validation": "^13.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.27",
+        "orchestra/testbench": "^11.0",
+        "phpunit/phpunit": "^12.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "LaravelAccess\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "LaravelAccess\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "lint": "pint --parallel",
+        "lint:check": "pint --parallel --test"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "LaravelAccess\\AccessServiceProvider"
+            ],
+            "aliases": {
+                "Access": "LaravelAccess\\Facades\\Access"
+            }
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
