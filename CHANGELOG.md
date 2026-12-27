@@ -16,6 +16,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Artisan commands: `access:install`, `access:assign-super-admin`, `access:doctor`.
 - Agent instructions in `AGENTS.md` and a Laravel Boost guideline.
 
+### Changed
+
+- Composer package name is `martinpavlinovnikolov/laravel-access`.
+
 ### Fixed
 
 - Deleting a permission or action now removes its grants even when the database does not enforce foreign keys.
+- PHPUnit no longer requires a missing `tests/Unit` directory.

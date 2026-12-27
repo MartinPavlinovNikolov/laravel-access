@@ -14,7 +14,7 @@ Coding agents should read [`AGENTS.md`](AGENTS.md). Laravel Boost loads the pack
 ## Installation
 
 ```bash
-composer require laravel-access/laravel-access
+composer require martinpavlinovnikolov/laravel-access
 php artisan access:install
 php artisan migrate
 ```

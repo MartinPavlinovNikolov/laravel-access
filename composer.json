@@ -1,5 +1,5 @@
 {
-    "name": "laravel-access/laravel-access",
+    "name": "martinpavlinovnikolov/laravel-access",
     "description": "Standalone roles, permissions, and actions for Laravel with optional teams and a JSON management API.",
     "keywords": [
         "laravel",
@@ -10,12 +10,13 @@
         "acl",
         "rbac"
     ],
-    "homepage": "https://github.com/laravel-access/laravel-access",
+    "homepage": "https://github.com/MartinPavlinovNikolov/laravel-access",
     "license": "MIT",
     "type": "library",
     "authors": [
         {
-            "name": "Laravel Access"
+            "name": "Martin Nikolov",
+            "homepage": "https://github.com/MartinPavlinovNikolov"
         }
     ],
     "require": {

@@ -17,7 +17,7 @@ Do not copy Spatie Permission APIs. This package has no `givePermissionTo()`, `h
 ## Install into a host application
 
 ```bash
-composer require laravel-access/laravel-access
+composer require martinpavlinovnikolov/laravel-access
 php artisan access:install
 php artisan migrate
 php artisan access:assign-super-admin admin@example.com
